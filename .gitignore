@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.streamlit/
+.venv/
+.venv312/
+work/
+outputs/*.zip

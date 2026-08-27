@@ -1,0 +1,22 @@
+{
+  "filters": {
+    "indication": "melanoma",
+    "sample_type": "PBMC",
+    "time": 0,
+    "treatment": "miraclib"
+  },
+  "sample_count_by_project": {
+    "prj1": 384,
+    "prj3": 272
+  },
+  "unique_subjects_by_response": {
+    "yes": 331,
+    "no": 325
+  },
+  "unique_subjects_by_gender": {
+    "M": 344,
+    "F": 312
+  },
+  "melanoma_male_responder_average_b_cells_at_time_0": 10206.15,
+  "average_scope_note": "All sample and treatment types; melanoma males, responders, time=0."
+}

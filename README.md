@@ -36,4 +36,6 @@ This normalization avoids repeating patient metadata for every specimen and avoi
 
 ## Dashboard link
 
-Local/Codespaces: `http://localhost:8501` (use the Codespaces forwarded-port URL). Add a permanent deployed Streamlit URL here after connecting this GitHub repository to Streamlit Community Cloud.
+[Open the live Streamlit dashboard](https://immune-cell-trial-analysis.streamlit.app/)
+
+For local or Codespaces use, run `make dashboard` and open port **8501** (`http://localhost:8501` locally or the forwarded-port URL in Codespaces).
